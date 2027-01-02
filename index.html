@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICHULALAND: descarga el launcher</title>
+<meta name="description" content="Escribe aquí la frase de tu servidor">
+<link rel="icon" href="pagina/icono.png">
+<style>
+@font-face { font-family: Gotica; src: url(pagina/gotica.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Rotulo; src: url(pagina/rotulo.woff2) format('woff2'); font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; align-items: center; color: #f8ead2; font: 17px/1.55 'Segoe UI', system-ui, sans-serif;
+  background: #16151b; }
+body::before { content: ''; position: fixed; inset: 0; z-index: -1; background: linear-gradient(to right, rgb(20 16 22 / .95), rgb(20 16 22 / .82) 45%, rgb(20 16 22 / .12)), url(pagina/fondo.jpg) 50% 16% / cover; }
+@media (max-width: 760px) { body::before { background: linear-gradient(rgb(20 16 22 / .74), rgb(20 16 22 / .9)), url(pagina/fondo.jpg) 50% 0 / cover; } }
+main { min-width: 0; padding: 48px clamp(20px, 6vw, 84px); }
+main > * { max-width: 620px; }
+h1 { margin: 0 0 10px; font: 400 clamp(52px, 10vw, 92px)/.9 Gotica, serif; color: #ffdf9e; overflow-wrap: anywhere; }
+p { margin: 0; }
+.boton { display: inline-block; margin: 30px 0 10px; padding: 16px 30px 19px; font: 700 23px/1.2 Rotulo, Georgia, serif; text-decoration: none; color: #1d1503; background: #ffb020;
+  border: 3px solid #4a4744; box-shadow: inset 0 2px 0 rgb(255 255 255 / .45), inset 0 -4px 0 rgb(0 0 0 / .24), 0 0 0 2px #1c120a; }
+.boton:hover { filter: brightness(1.1); }
+.boton:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.nota { color: #d6bd97; font-size: 15px; }
+ol { margin: 36px 0 30px; padding-left: 1.3em; display: grid; gap: 10px; }
+ol::marker, li::marker { font-weight: 700; color: #ffb020; }
+</style>
+</head>
+<body>
+<main>
+<h1>PICHULALAND</h1>
+<p>Escribe aquí la frase de tu servidor</p>
+<a class="boton" href="https://github.com/TheClemts/modpack.V1/releases/download/archivos/launcher-mi-servidor-instalador-1.0.10.exe" download>Descargar para Windows</a>
+      <p class="nota">Versión 1.0.10, 120 MB. Después se actualiza solo.</p>
+<ol>
+<li>Abre el archivo descargado. Se instala y se abre solo.</li>
+<li>Inicia sesión con tu cuenta de Microsoft. Necesitas Minecraft: Java Edition.</li>
+<li>Espera a que termine de prepararse y pulsa «Entrar al servidor».</li>
+</ol>
+<p class="nota">Windows puede avisar de que el editor es desconocido, porque el programa no lleva firma de pago. Instálalo solo si lo has descargado de esta página.</p>
+</main>
+</body>
+</html>

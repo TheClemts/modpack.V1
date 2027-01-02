@@ -1,0 +1,5 @@
+# Apotheosis: sin el modulo de spawners. Este archivo debe ser igual en el servidor y en los jugadores.
+
+general {
+    B:"Enable Spawner Module"=false
+}

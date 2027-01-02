@@ -1,0 +1,13 @@
+#Barras medievales de vida, mana y comida
+barrasMedievales = true
+#Nivel y vida encima de los monstruos
+placasDeMonstruos = true
+#Numeros de dano al golpear
+numerosDeDano = true
+#Ventana medieval para hablar con los personajes
+charlaMedieval = true
+#Chat con marco y con la cara de quien habla
+chatMedieval = true
+#Aviso con la moneda girando cuando ganas o gastas dinero
+avisosDeMonedas = true
+

@@ -1,0 +1,16 @@
+#Cantidad de particulas (0 = ninguna, 1 = todas)
+#Range: 0.0 ~ 1.0
+particulas = 0.6
+#Particulas alrededor de quien lleva un arma evolucionada
+particulas_ambiente = true
+#Hasta cuantos bloques se dibujan las animaciones
+#Range: 16 ~ 256
+distancia_animaciones = 56
+#A partir de cuantos bloques las armas usan un modelo mas simple
+#Range: 2 ~ 256
+distancia_modelo_simple = 9
+#Con shaders, las animaciones de luz tambien proyectan sombra (cuesta rendimiento)
+sombras_animaciones = false
+#Muestra la barra de la definitiva y los requisitos de evolucion
+panel = true
+

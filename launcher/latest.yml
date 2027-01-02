@@ -1,0 +1,8 @@
+version: 1.0.10
+files:
+  - url: https://github.com/TheClemts/modpack.V1/releases/download/archivos/launcher-mi-servidor-instalador-1.0.10.exe
+    sha512: H4tKAVdImZ9WVyBxaOln4fEmER8uXxf3KofchxxK5I6EmDPMOZ3EzA2A8OsQkxuLorRyFPV/2aDYDBHGIqRHCA==
+    size: 126147250
+path: https://github.com/TheClemts/modpack.V1/releases/download/archivos/launcher-mi-servidor-instalador-1.0.10.exe
+sha512: H4tKAVdImZ9WVyBxaOln4fEmER8uXxf3KofchxxK5I6EmDPMOZ3EzA2A8OsQkxuLorRyFPV/2aDYDBHGIqRHCA==
+releaseDate: '2027-01-02T00:53:42.746Z'

@@ -1,0 +1,9 @@
+version:3465
+renderDistance:8
+simulationDistance:5
+entityDistanceScaling:0.75
+biomeBlendRadius:1
+mipmapLevels:2
+particles:1
+key_key.display_skill_tree:key.keyboard.j
+key_key.origins.view_origin:key.keyboard.i

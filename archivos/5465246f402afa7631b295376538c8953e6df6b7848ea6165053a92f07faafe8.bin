@@ -1,0 +1,4 @@
+#false: la planta solo crece si la alumbra un farol (normal o de almas) o un tubo de luz blanca.
+#true: también crece en oscuridad total, a la mitad de velocidad.
+crece_a_oscuras = false
+

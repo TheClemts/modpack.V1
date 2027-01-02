@@ -1,0 +1,104 @@
+[
+  {
+    "version": "1.0.10",
+    "fecha": "2027-01-02T00:54:47.579Z",
+    "notas": "Llegan las Armas de Héroe, nacidas del corazón del Rey Demonio, con evolución y guía propia. Bodas, bendiciones y bautizos con un sacerdote jugador y su monaguillo. Oficios nuevos: cerveza, vino, ganado, tabaco y cine. Y dinero de verdad: banco, cambio de monedas y pedir o dar entre jugadores desde el monedero (tecla Ñ).",
+    "nuevos": [
+      "Armas de Heroes Pichulaland",
+      "Carteles",
+      "Cerveza Medieval",
+      "Cine",
+      "Planta de Cigarro",
+      "Sacerdote y Boda",
+      "Vacas y Ordeño",
+      "Vino Medieval"
+    ],
+    "actualizados": [
+      "Minecraft Comes Alive (tres esposas)",
+      "Gremio de PICHULALAND"
+    ],
+    "retirados": []
+  },
+  {
+    "version": "1.0.9",
+    "fecha": "2027-01-01T08:47:23.030Z",
+    "notas": "Alborada estrena catedral y cada reino tiene su propia casa del Gremio. Árbol de habilidades nuevo e interactivo (J): tu clase te regala puntos al subir. Los 64 poderes evolucionan usándolos en combate y la Maestra Oriel te ayuda a cambiar de clase. Vecinos con nombres, diálogos y árbol familiar nuevos.",
+    "nuevos": [],
+    "actualizados": [
+      "Gremio de PICHULALAND"
+    ],
+    "retirados": []
+  },
+  {
+    "version": "1.0.7",
+    "fecha": "2026-12-30T18:03:48.155Z",
+    "notas": "Gremio de aventureros: carné, contratos, clases con habilidades (Z, X, C y G) y siete misiones por rango que se renuevan cada día. Monedas de oro, plata y cobre, tiendas y diálogos nuevos, vecinos con familia y rodar con Alt izquierdo. Distant Horizons, opcional.",
+    "nuevos": [
+      "Distant Horizons",
+      "Combat Roll",
+      "Minecraft Comes Alive",
+      "Gremio de PICHULALAND"
+    ],
+    "actualizados": [],
+    "retirados": []
+  },
+  {
+    "version": "1.0.6",
+    "fecha": "2026-12-30T00:51:20.888Z",
+    "notas": "Vecinos con vida: añadido Custom NPCs para hablar, comerciar y hacer misiones en Alborada. El diario de misiones se abre con la L y los progresos pasan a F9.",
+    "nuevos": [
+      "Custom NPCs"
+    ],
+    "actualizados": [],
+    "retirados": []
+  },
+  {
+    "version": "1.0.5",
+    "fecha": "2026-12-29T18:04:41.538Z",
+    "notas": "Shaders instalados",
+    "nuevos": [],
+    "actualizados": [],
+    "retirados": []
+  },
+  {
+    "version": "1.0.3",
+    "fecha": "2026-12-29T16:56:57.147Z",
+    "notas": "Clases RPG: elige entre 16 al entrar. Arreglado el cierre al usar poderes de Mowzie. El árbol de habilidades se abre con la J y tu clase con la I.",
+    "nuevos": [
+      "Pehkui",
+      "Caelus API",
+      "Gods and Heroes RPG Classes",
+      "Origins",
+      "Clases de PICHULALAND",
+      "Soulbound"
+    ],
+    "actualizados": [
+      "FirstPerson"
+    ],
+    "retirados": []
+  },
+  {
+    "version": "1.0.2",
+    "fecha": "2026-12-29T15:14:05.999Z",
+    "notas": "Ajustes de la pantalla de carga",
+    "nuevos": [],
+    "actualizados": [],
+    "retirados": []
+  },
+  {
+    "version": "1.0.1",
+    "fecha": "2026-12-29T15:10:02.932Z",
+    "notas": "Pantalla de carga con el minijuego",
+    "nuevos": [],
+    "actualizados": [],
+    "retirados": []
+  },
+  {
+    "version": "1.0.0",
+    "fecha": "2026-12-29T15:04:18.258Z",
+    "notas": "Modpack PICHULALAND para Forge 1.20.1",
+    "nuevos": [],
+    "actualizados": [],
+    "retirados": []
+  }
+]

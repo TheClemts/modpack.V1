@@ -1,0 +1,9 @@
+#Multiplica el dano de habilidades y definitivas
+#Range: 0.0 ~ 10.0
+dano_habilidades = 1.0
+#Multiplica lo que pide cada evolucion (0.5 = la mitad)
+#Range: 0.05 ~ 20.0
+requisitos_evolucion = 1.0
+#Las habilidades tambien hieren a otros jugadores (si el servidor permite PvP)
+herir_jugadores = false
+

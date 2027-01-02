@@ -1,0 +1,32 @@
+#Los monstruos tienen nivel: suben al alejarse de la capital
+monstruosConNivel = true
+#Range: 1 ~ 200
+nivelMaximo = 40
+#Cada cuantos bloques de distancia sube un nivel
+#Range: 16 ~ 10000
+bloquesPorNivel = 250
+#Vida extra por nivel (0.04 = 4%)
+#Range: 0.0 ~ 1.0
+vidaPorNivel = 0.04
+#Dano extra por nivel
+#Range: 0.0 ~ 1.0
+danoPorNivel = 0.02
+#Range: -30000000 ~ 30000000
+capitalX = 1192
+#Range: -30000000 ~ 30000000
+capitalZ = 1686
+#Los monstruos sueltan monedas
+monstruosConMonedas = true
+#Los aldeanos comercian con monedas de plata en vez de esmeraldas
+aldeanosConMonedas = true
+#Cuanto dinero sueltan los monstruos: 100 es lo normal, 50 la mitad
+#Range: 0 ~ 1000
+monedasDeMonstruos = 100
+#Misiones del rango que hay que entregar antes de poder hacer el examen
+#Range: 0 ~ 100
+misionesParaExamen = 7
+#Paginas que un jugador normal puede poner en el cine (los administradores y quien tenga la etiqueta pl_confianza, cualquiera)
+paginasDelCine = "youtube.com youtu.be twitch.tv www.google.com"
+#Paginas de las que un jugador normal puede enlazar en un cartel
+paginasDeCarteles = "imgur.com ibb.co postimg.cc youtube.com youtu.be"
+

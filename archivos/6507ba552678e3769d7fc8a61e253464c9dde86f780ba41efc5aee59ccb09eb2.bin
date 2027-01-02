@@ -1,0 +1,3 @@
+# Carga los modelos de bloques y objetos solo cuando hacen falta. Es el mayor ahorro de RAM para el jugador.
+# Si ves bloques u objetos morados y negros, cambia true por false y reinicia.
+mixin.perf.dynamic_resources=true

@@ -1,0 +1,115 @@
+{
+  "nombre": "PICHULALAND",
+  "lema": "Escribe aquí la frase de tu servidor",
+  "direccion": "localhost",
+  "puerto": 25565,
+  "ramRecomendada": 6,
+  "juego": {
+    "idioma": "es_es",
+    "menu": true,
+    "carga": true,
+    "titulo": "",
+    "subtitulo": "RPG full EXTREME",
+    "frases": [
+      "¡Las papas están subiendo!",
+      "¡El pollo también subió!",
+      "¡Se vende casa con vista al Creeper!",
+      "¡Mi mamá me llama a comer!",
+      "¡Quién se comió mi pan!",
+      "¡Fíame un diamante!",
+      "¡Hoy no se fía, mañana sí!",
+      "¡La vaca me miró feo!",
+      "¡Baja el volumen, vecino!",
+      "¡Se me quemó el arroz!",
+      "¡Se busca gallina, responde a Pepe!",
+      "¡El aldeano me estafó otra vez!",
+      "¡Cinco minutos más y me duermo!",
+      "¡No era lag, era yo!",
+      "¡Compro esmeraldas a precio justo!",
+      "¡El dragón pidió delivery!",
+      "¡La señora del pan ya pasó!",
+      "¡Cavé para abajo y me arrepentí!",
+      "¡Trae hielo!",
+      "¡Me robaron la cama!",
+      "¡El Creeper solo quería un abrazo!",
+      "¡Se cayó el internet del vecino!",
+      "¡Oferta: dos palos por uno!",
+      "¡Los cerdos vuelan bajito hoy!",
+      "¡Zombi busca trabajo de noche!",
+      "¡Quién dejó la puerta abierta!",
+      "¡El burro sabe demasiado!",
+      "¡Esto con papas es otra cosa!",
+      "¡Perdí las llaves del castillo!",
+      "¡Ya casi es viernes!"
+    ],
+    "teclas": {
+      "key_key.display_skill_tree": {
+        "de": "key.keyboard.o",
+        "a": "key.keyboard.j"
+      },
+      "key_key.advancements": {
+        "de": "key.keyboard.l",
+        "a": "key.keyboard.f9"
+      },
+      "key_key.origins.view_origin": {
+        "de": "key.keyboard.o",
+        "a": "key.keyboard.i"
+      },
+      "key_keybinds.combatroll.roll": {
+        "de": "key.keyboard.r",
+        "a": "key.keyboard.left.alt"
+      },
+      "key_key.relics.ability_list": {
+        "de": "key.keyboard.left.alt",
+        "a": "key.keyboard.grave.accent"
+      },
+      "key_key.origins.primary_active": {
+        "de": "key.keyboard.g",
+        "a": "key.keyboard.f4"
+      },
+      "key_key.curios.open.desc": {
+        "de": "key.keyboard.g",
+        "a": "key.keyboard.period"
+      },
+      "key_key.voice_chat_group": {
+        "de": "key.keyboard.g",
+        "a": "key.keyboard.comma"
+      },
+      "key_gui.xaero_enlarge_map": {
+        "de": "key.keyboard.z",
+        "a": "key.keyboard.minus"
+      },
+      "key_quark.keybind.change_hotbar": {
+        "de": "key.keyboard.z",
+        "a": "key.keyboard.f10"
+      },
+      "key_key.travelersbackpack.cycle_tool": {
+        "de": "key.keyboard.z",
+        "a": "key.keyboard.f8"
+      },
+      "key_key.cataclysm.ability": {
+        "de": "key.keyboard.x",
+        "a": "key.keyboard.equal"
+      },
+      "key_key.cataclysm.helmet_ability": {
+        "de": "key.keyboard.c",
+        "a": "key.keyboard.left.bracket"
+      },
+      "key_key.socialInteractions": {
+        "de": "key.keyboard.p",
+        "a": "key.keyboard.unknown"
+      }
+    }
+  },
+  "tema": {
+    "estilo": "castillo",
+    "acento": "#ffb020",
+    "fondo": "",
+    "logo": "medios/image_3cec4d86-my8us9un.jpg"
+  },
+  "enlaces": [],
+  "mantenimiento": {
+    "activo": false,
+    "mensaje": ""
+  }
+}
